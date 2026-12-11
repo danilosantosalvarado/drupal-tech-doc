@@ -1,0 +1,20 @@
+id: eventos
+label: Eventos
+display:
+  default:
+    id: default
+    display_title: 'Por defecto'
+    display_plugin: default
+    display_options:
+      filters:
+        type:
+          field: type
+          entity_type: node
+          value:
+            evento: evento
+  page_1:
+    id: page_1
+    display_title: Página
+    display_plugin: page
+    display_options:
+      path: eventos

@@ -1,0 +1,5 @@
+field_name: field_roto
+bundle: evento
+label: 'A | B'
+required: false
+field_type: string

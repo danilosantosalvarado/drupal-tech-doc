@@ -1,0 +1,14 @@
+id: paginas
+label: Páginas
+display:
+  default:
+    id: default
+    display_title: 'Por defecto'
+    display_plugin: default
+    display_options:
+      filters:
+        type:
+          field: type
+          entity_type: node
+          value:
+            page: page

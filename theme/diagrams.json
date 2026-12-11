@@ -1,0 +1,61 @@
+{
+  "_comment": "Configuración de los diagramas Mermaid del PDF. Se puede ajustar sin tocar build-pdf.mjs. Tokens: {primary} {secondary} se sustituyen con theme/brand.json.",
+  "layout": "elk",
+  "fontSize": "17px",
+  "maxWidthPx": 640,
+  "maxHeightPx": 700,
+  "elk": {
+    "mergeEdges": true,
+    "nodePlacementStrategy": "BRANDES_KOEPF"
+  },
+  "flowchart": {
+    "htmlLabels": true,
+    "padding": 22,
+    "curve": "basis",
+    "wrappingWidth": 220
+  },
+  "sequence": {
+    "useMaxWidth": false,
+    "actorMargin": 30,
+    "width": 165,
+    "messageMargin": 30,
+    "boxMargin": 6,
+    "wrap": false,
+    "actorFontSize": 15,
+    "messageFontSize": 15,
+    "noteFontSize": 15
+  },
+  "themeVariables": {
+    "primaryColor": "#E8F0FB",
+    "primaryBorderColor": "{secondary}",
+    "primaryTextColor": "#1A1A1A",
+    "secondaryColor": "#E8F5E9",
+    "tertiaryColor": "#F5F7FA",
+    "lineColor": "#555555",
+    "edgeLabelBackground": "#FFFFFF",
+    "noteBkgColor": "#FFF8E1",
+    "noteBorderColor": "#F9A825",
+    "actorBkg": "#E8F0FB",
+    "actorBorder": "{secondary}",
+    "signalColor": "#333333",
+    "fontFamily": "Arial, Helvetica, sans-serif"
+  },
+  "themeCSS": ".node rect,.node polygon,.node path,.node circle{filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.22))}.cluster rect{rx:10px;ry:10px;fill:#FAFBFC!important;stroke:#C9CED6!important}.cluster-label .nodeLabel,.cluster-label span{font-weight:700;color:#3A3F47}.edgeLabel,.edgeLabel p{background:#fff;font-size:13px}",
+  "_classDefs_help": "Clases semánticas para flowchart: se añaden solas si el diagrama no define las suyas. Uso: A[\"texto\"]:::mod",
+  "classDefs": {
+    "client": "fill:#E8F0FB,stroke:{secondary},color:#0b2a5b,stroke-width:1.5px",
+    "mod": "fill:#FFFFFF,stroke:{secondary},color:#1A1A1A,stroke-width:1.5px",
+    "dep": "fill:#FDE9EE,stroke:{primary},color:#5b0a22,stroke-width:1.5px",
+    "core": "fill:#F1F3F5,stroke:#6B7280,color:#1A1A1A,stroke-width:1.5px",
+    "db": "fill:#E8F5E9,stroke:#2E7D32,color:#143d17,stroke-width:1.5px",
+    "ext": "fill:#FFFFFF,stroke:#9AA0A6,color:#444444,stroke-width:1.5px,stroke-dasharray:4 3",
+    "warn": "fill:#FFF1E0,stroke:#E8730C,color:#4A2A00,stroke-width:1.5px"
+  },
+  "fontSizePx": 17,
+  "d2": {
+    "layout": "elk",
+    "theme": 0,
+    "pad": 24,
+    "_help": "Opcional. Requiere el binario `d2` en el PATH o en D2_PATH. Se usa elk (gratuito, estable); tala es opcional y su licencia no está clara."
+  }
+}

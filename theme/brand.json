@@ -1,0 +1,17 @@
+{
+  "_comment": "Tokens de marca del PDF. Para una marca propia, copiar a theme/brand.local.json (no se versiona) o pasar --brand otra-marca.json.",
+  "headerBrand": "",
+  "headerBrandNote": "Vacío = se toma del campo **Proyecto:** del .md (texto antes de ' — '). Ej: 'sitio.com'.",
+  "footerText": "Documentación técnica",
+  "primary": "#1F4E79",
+  "secondary": "#2E75B6",
+  "ink": "#1A1A1A",
+  "muted": "#555555",
+  "border": "#CCCCCC",
+  "surface": "#F5F7FA",
+  "noteBg": "#FFF8E1",
+  "noteBorder": "#F9A825",
+  "codeBg": "#2D2D2D",
+  "fontBody": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+  "fontMono": "'SF Mono', 'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace"
+}

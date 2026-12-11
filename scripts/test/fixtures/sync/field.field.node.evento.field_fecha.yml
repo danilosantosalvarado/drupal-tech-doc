@@ -1,0 +1,6 @@
+field_name: field_fecha
+bundle: evento
+label: Fecha
+description: 'Día del evento.'
+required: true
+field_type: datetime
